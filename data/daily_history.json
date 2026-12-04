@@ -46621,12 +46621,12 @@
     }
   },
   "2026-12-04": {
-    "current_hour": 14,
-    "pv": 3110.22,
-    "import": 1233.92,
-    "export": 522.78,
-    "self_consumption": 2587.44,
-    "consumption": 3821.36,
+    "current_hour": 22,
+    "pv": 4093.84,
+    "import": 2312.45,
+    "export": 566.4,
+    "self_consumption": 3527.44,
+    "consumption": 5839.89,
     "hourly": {
       "pv": [
         0.0,
@@ -46644,11 +46644,11 @@
         469.4,
         468.43,
         442.37,
-        0.0,
-        0.0,
-        0.0,
-        0.0,
-        0.0,
+        391.6,
+        310.89,
+        192.74,
+        79.29,
+        9.1,
         0.0,
         0.0,
         0.0,
@@ -46670,14 +46670,14 @@
         363.79,
         375.54,
         355.3,
-        0.0,
-        0.0,
-        0.0,
-        0.0,
-        0.0,
-        0.0,
-        0.0,
-        0.0,
+        355.31,
+        340.43,
+        321.76,
+        245.69,
+        226.45,
+        187.9,
+        175.36,
+        165.63,
         0.0
       ],
       "grid": [
@@ -46696,14 +46696,14 @@
         2.81,
         5.89,
         0.51,
-        0.0,
-        0.0,
-        0.0,
-        0.0,
-        0.0,
-        0.0,
-        0.0,
-        0.0,
+        3.33,
+        33.54,
+        129.02,
+        166.4,
+        217.35,
+        187.9,
+        175.36,
+        165.63,
         0.0
       ],
       "export": [
@@ -46722,8 +46722,8 @@
         108.42,
         98.78,
         87.58,
-        0.0,
-        0.0,
+        39.62,
+        4.0,
         0.0,
         0.0,
         0.0,
@@ -46735,46 +46735,46 @@
     },
     "tou_breakdown": {
       "peak": {
-        "generation": 428.76,
-        "import": 166.4,
-        "self_consumption": 427.96,
+        "generation": 517.15,
+        "import": 738.05,
+        "self_consumption": 516.35,
         "export": 0.8,
-        "utility_cost": 474.39,
-        "pv_savings": 1220.07,
+        "utility_cost": 2104.11,
+        "pv_savings": 1472.06,
         "export_savings": 0.0
       },
       "standard": {
-        "generation": 2678.29,
-        "import": 268.28,
-        "self_consumption": 2156.31,
-        "export": 521.98,
-        "utility_cost": 430.0,
-        "pv_savings": 3456.13,
-        "export_savings": 851.92
+        "generation": 3573.52,
+        "import": 609.53,
+        "self_consumption": 3007.92,
+        "export": 565.6,
+        "utility_cost": 976.95,
+        "pv_savings": 4821.09,
+        "export_savings": 923.12
       },
       "off_peak": {
         "generation": 3.17,
-        "import": 799.24,
+        "import": 964.87,
         "self_consumption": 3.17,
         "export": 0.0,
-        "utility_cost": 915.05,
+        "utility_cost": 1104.68,
         "pv_savings": 3.63,
         "export_savings": 0.0
       }
     },
     "savings": {
       "pv_savings": {
-        "peak": 950.76,
-        "standard": 3612.62,
+        "peak": 1296.17,
+        "standard": 4925.06,
         "off_peak": 0.0,
-        "total": 4563.39
+        "total": 6221.23
       },
       "export_savings": {
-        "standard": 743.26,
+        "standard": 805.27,
         "off_peak": 0.0,
-        "total": 743.26
+        "total": 805.27
       },
-      "total": 5306.65
+      "total": 7026.5
     }
   }
 }
